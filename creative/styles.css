@@ -5,37 +5,37 @@
 
 @font-face {
   font-family: 'Syncopate';
-  src: url('../specta/assets/fonts/Syncopate-Bold.ttf') format('truetype');
+  src: url('assets/fonts/Syncopate-Bold.ttf') format('truetype');
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'Poppins';
-  src: url('../specta/assets/fonts/Poppins-Medium.ttf') format('truetype');
+  src: url('assets/fonts/Poppins-Medium.ttf') format('truetype');
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: 'Poppins';
-  src: url('../specta/assets/fonts/Poppins-SemiBold.ttf') format('truetype');
+  src: url('assets/fonts/Poppins-SemiBold.ttf') format('truetype');
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
   font-family: 'Poppins';
-  src: url('../specta/assets/fonts/Poppins-Bold.ttf') format('truetype');
+  src: url('assets/fonts/Poppins-Bold.ttf') format('truetype');
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'JetBrains Mono';
-  src: url('../specta/assets/fonts/JetBrainsMono-Medium.ttf') format('truetype');
+  src: url('assets/fonts/JetBrainsMono-Medium.ttf') format('truetype');
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: 'JetBrains Mono';
-  src: url('../specta/assets/fonts/JetBrainsMono-Bold.ttf') format('truetype');
+  src: url('assets/fonts/JetBrainsMono-Bold.ttf') format('truetype');
   font-weight: 700;
   font-display: swap;
 }
