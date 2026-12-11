@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#07080b" />
+  <meta name="theme-color" content="#050505" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>what-is-next™ creative</title>
   <meta name="description" content="what-is-next™ creative - affordable VST plugins, free Max for Live devices, and Ableton racks built for artists." />
@@ -17,10 +17,10 @@
   <link rel="preload" as="font" href="assets/fonts/Syncopate-Bold.ttf" type="font/ttf" crossorigin />
   <link rel="preload" as="font" href="assets/fonts/Poppins-Bold.ttf" type="font/ttf" crossorigin />
 
-  <link rel="stylesheet" href="styles.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
-  <!-- Full-Resolution WebGL Animated Aurora + 24fps Film Grain -->
+  <!-- Full-Resolution WebGL Monochrome Aurora + 24fps Film Grain -->
   <canvas id="aurora-canvas" aria-hidden="true"></canvas>
 
   <!-- Floating Rounded Capsule Top Bar -->
@@ -33,9 +33,9 @@
 
       <nav class="nav__links" aria-label="Primary">
         <a href="/specta/" class="nav__link nav__link--accent">SPECTA</a>
-        <a href="#devices" class="nav__link" data-scroll-to="#devices" data-lang="nav_devices">Devices</a>
-        <a href="#racks" class="nav__link" data-scroll-to="#racks" data-lang="nav_racks">Racks</a>
-        <a href="https://what-is-next.vip/tools" class="nav__link" data-lang="nav_tools">Tools</a>
+        <a href="#devices" class="nav__link" data-scroll-to="#devices">Devices</a>
+        <a href="#racks" class="nav__link" data-scroll-to="#racks">Racks</a>
+        <a href="https://what-is-next.vip/tools" class="nav__link">Tools</a>
       </nav>
 
       <div class="nav__actions">
@@ -44,10 +44,9 @@
             <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
           </svg>
         </a>
-        <button type="button" class="nav__lang" id="langBtn" aria-label="Switch language">PL</button>
-        <a href="mailto:demo@what-is-next.vip" class="nav__link nav__contact" data-lang="nav_contact">Contact</a>
+        <a href="mailto:demo@what-is-next.vip" class="nav__link nav__contact">Contact</a>
         <button type="button" class="nav__cta" data-open-modal>
-          <span data-lang="nav_download">Download</span>
+          <span>Download</span>
           <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
             <path d="M7 2.5V10.5M7 10.5L3.8 7.3M7 10.5L10.2 7.3M2.5 12H11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -58,24 +57,23 @@
 
   <main>
     <!-- HERO: OUR FIRST VST. EVER. / MEET SPECTA -->
-    <section class="hero" id="top" data-aurora="0">
+    <section class="hero" id="top">
       <div class="hero__content">
-        <span class="hero__kicker">WHAT-IS-NEXT™ CREATIVE</span>
-        <h1 class="hero__title" data-lang="hero_title">Our First VST. Ever.</h1>
+        <h1 class="hero__title">Our First VST. Ever.</h1>
         <p class="hero__subtitle">
-          <span data-lang="hero_meet">Meet</span>
+          <span>Meet</span>
           <span class="hero__brand">SPECTA<sup class="tm">™</sup></span>
         </p>
 
         <div class="hero__actions">
           <a href="/specta/" class="btn btn--primary">
-            <span data-lang="hero_cta_specta">Explore SPECTA</span>
+            <span>Explore SPECTA</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
           <a href="#devices" class="btn btn--minimal" data-scroll-to="#devices">
-            <span data-lang="hero_cta_free">Free Devices &amp; Racks</span>
+            <span>Free Devices &amp; Racks</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M8 3.5V12.5M8 12.5L4 8.5M8 12.5L12 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -104,7 +102,7 @@
           <div class="vst-card__bar">
             <div class="vst-card__meta">
               <span class="vst-card__badge">VST3 &amp; AU</span>
-              <span class="vst-card__desc" data-lang="vst_bar_desc">Six real-time FFT spectral modules for macOS &amp; Windows</span>
+              <span class="vst-card__desc">Six real-time FFT spectral modules for macOS &amp; Windows</span>
             </div>
             <span class="vst-card__go">
               <span>what-is-next.vip/specta</span>
@@ -118,12 +116,12 @@
     </section>
 
     <!-- PHILOSOPHY -->
-    <section class="philosophy" id="philosophy" data-aurora="1">
+    <section class="philosophy" id="philosophy">
       <div class="container">
         <div class="philosophy__head reveal">
-          <span class="section-kicker" data-lang="phil_kicker">PHILOSOPHY</span>
-          <h2 class="philosophy__title" data-lang="phil_title">Music tools should be affordable - or free.</h2>
-          <p class="philosophy__copy" data-lang="phil_copy">
+          <span class="section-kicker">PHILOSOPHY</span>
+          <h2 class="philosophy__title">Music tools should be affordable - or free.</h2>
+          <p class="philosophy__copy">
             Great sound design shouldn't be locked behind overpriced subscriptions or massive studio budgets. At what-is-next™ creative, we build fairly priced VST plugins alongside completely free Max for Live devices and Ableton racks - so every artist can create without limits.
           </p>
         </div>
@@ -131,39 +129,39 @@
         <div class="spec-matrix reveal">
           <a href="/specta/" class="spec-cell spec-cell--link">
             <span class="spec-cell__num">01</span>
-            <h3 data-lang="pillar1_title">SPECTA™ VST</h3>
-            <p data-lang="pillar1_desc">Our flagship 6-module spectral processing suite for macOS &amp; Windows, priced fairly for independent artists.</p>
+            <h3>SPECTA™ VST</h3>
+            <p>Our flagship 6-module spectral processing suite for macOS &amp; Windows, priced fairly for independent artists.</p>
           </a>
           <a href="#devices" class="spec-cell spec-cell--link" data-scroll-to="#devices">
             <span class="spec-cell__num">04</span>
-            <h3 data-lang="pillar2_title">Free M4L Devices</h3>
-            <p data-lang="pillar2_desc">Custom Max for Live utilities built for stereo imaging, mid/side splitting, MIDI pitch shifting, and real-time metering.</p>
+            <h3>Free M4L Devices</h3>
+            <p>Custom Max for Live utilities built for stereo imaging, mid/side splitting, MIDI pitch shifting, and real-time metering.</p>
           </a>
           <a href="#racks" class="spec-cell spec-cell--link" data-scroll-to="#racks">
             <span class="spec-cell__num">08</span>
-            <h3 data-lang="pillar3_title">Free Ableton Racks</h3>
-            <p data-lang="pillar3_desc">Lightweight native Ableton effect racks for instant workflow - reverb, modulation, delay, lo-fi, bitcrushing, and risers.</p>
+            <h3>Free Ableton Racks</h3>
+            <p>Lightweight native Ableton effect racks for instant workflow - reverb, modulation, delay, lo-fi, bitcrushing, and risers.</p>
           </a>
         </div>
       </div>
     </section>
 
     <!-- MAX FOR LIVE DEVICES -->
-    <section class="devices" id="devices" data-aurora="2">
+    <section class="devices" id="devices">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker" data-lang="devices_kicker">FREE COLLECTION</span>
+            <span class="section-kicker">FREE COLLECTION</span>
             <h2 class="section-title">
-              <span data-lang="m4l_section_title">Max for Live Devices</span>
+              <span>Max for Live Devices</span>
               <button type="button" class="tip-btn" aria-label="What is Max for Live?">
                 <span class="tip-icon">i</span>
-                <span class="tip-popover" role="tooltip" data-lang="tooltip_m4l">Max for Live devices are custom instruments and effects that extend Ableton Live's capabilities, created by the community.</span>
+                <span class="tip-popover" role="tooltip">Max for Live devices are custom instruments and effects that extend Ableton Live's capabilities, created by the community.</span>
               </button>
             </h2>
           </div>
           <a href="https://quei.gumroad.com/l/m4l" target="_blank" rel="noopener noreferrer" class="btn btn--minimal btn--sm">
-            <span data-lang="btn_get_m4l">Download M4L Pack</span>
+            <span>Download M4L Pack</span>
             <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
               <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5M10.5 3.5V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -171,7 +169,7 @@
         </div>
 
         <div class="devices-grid">
-          <article class="device-card reveal" style="--card-glow: rgba(22, 201, 105, 0.22);">
+          <article class="device-card reveal">
             <div class="device-card__top">
               <span class="device-card__num">01 / 04</span>
               <span class="device-card__tag">STEREO</span>
@@ -181,11 +179,11 @@
             </div>
             <div class="device-card__body">
               <h3>HAAZZ™</h3>
-              <p data-lang="haazz_desc">A simple Haas effect device with added dry/wet control, allowing you to create more stereo width and a controlled sense of chaos.</p>
+              <p>A simple Haas effect device with added dry/wet control, allowing you to create more stereo width and a controlled sense of chaos.</p>
             </div>
           </article>
 
-          <article class="device-card reveal" style="--card-glow: rgba(77, 122, 255, 0.24);">
+          <article class="device-card reveal">
             <div class="device-card__top">
               <span class="device-card__num">02 / 04</span>
               <span class="device-card__tag">ROUTING</span>
@@ -195,11 +193,11 @@
             </div>
             <div class="device-card__body">
               <h3>MEEDSIDE™</h3>
-              <p data-lang="meedside_desc">A straightforward mid/side splitter, letting you separate and process the center (mid) and sides of your stereo signal independently.</p>
+              <p>A straightforward mid/side splitter, letting you separate and process the center (mid) and sides of your stereo signal independently.</p>
             </div>
           </article>
 
-          <article class="device-card reveal" style="--card-glow: rgba(45, 196, 224, 0.22);">
+          <article class="device-card reveal">
             <div class="device-card__top">
               <span class="device-card__num">03 / 04</span>
               <span class="device-card__tag">MIDI</span>
@@ -210,16 +208,16 @@
             <div class="device-card__body">
               <h3>
                 <span>MEEDYSHEEFT™</span>
-                <button type="button" class="tip-btn tip-btn--warn" aria-label="Known issue">
-                  <span class="tip-icon tip-icon--warn">!</span>
-                  <span class="tip-popover" role="tooltip" data-lang="tooltip_mpe">Known Issue: MPE is currently not working as we couldn't make Meedysheeft pass the signal of modulation.</span>
+                <button type="button" class="tip-btn" aria-label="Known issue">
+                  <span class="tip-icon">!</span>
+                  <span class="tip-popover" role="tooltip">Known Issue: MPE is currently not working as we couldn't make Meedysheeft pass the signal of modulation.</span>
                 </button>
               </h3>
-              <p data-lang="meedysheeft_desc">A MIDI shifter with added octave modulation buttons, perfect for exploring different pitches and finding the right sound without editing the original MIDI.</p>
+              <p>A MIDI shifter with added octave modulation buttons, perfect for exploring different pitches and finding the right sound without editing the original MIDI.</p>
             </div>
           </article>
 
-          <article class="device-card reveal" style="--card-glow: rgba(255, 138, 61, 0.22);">
+          <article class="device-card reveal">
             <div class="device-card__top">
               <span class="device-card__num">04 / 04</span>
               <span class="device-card__tag">METERING</span>
@@ -229,7 +227,7 @@
             </div>
             <div class="device-card__body">
               <h3>OSCEEL™</h3>
-              <p data-lang="oscil_desc">A real-time oscilloscope for viewing waveforms, featuring adjustable sampling and gain. It displays mids in blue and sides in orange.</p>
+              <p>A real-time oscilloscope for viewing waveforms, featuring adjustable sampling and gain. It displays mids in blue and sides in orange.</p>
             </div>
           </article>
         </div>
@@ -237,15 +235,15 @@
     </section>
 
     <!-- CLASSIC ABLETON RACKS -->
-    <section class="racks" id="racks" data-aurora="3">
+    <section class="racks" id="racks">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker" data-lang="racks_kicker">LEGACY COLLECTION</span>
-            <h2 class="section-title" data-lang="racks_title">Classic Ableton Racks</h2>
+            <span class="section-kicker">LEGACY COLLECTION</span>
+            <h2 class="section-title">Classic Ableton Racks</h2>
           </div>
           <a href="https://quei.gumroad.com/l/rackpack" target="_blank" rel="noopener noreferrer" class="btn btn--minimal btn--sm">
-            <span data-lang="btn_get_racks">Download Rack Pack</span>
+            <span>Download Rack Pack</span>
             <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
               <path d="M3.5 10.5L10.5 3.5M10.5 3.5H5M10.5 3.5V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -262,7 +260,7 @@
                 <h3>R3VARB 2</h3>
                 <span class="rack-card__tag">REVERB</span>
               </div>
-              <p data-lang="rack1_short">Hit-ready reverb built for ultra-fast workflow.</p>
+              <p>Hit-ready reverb built for ultra-fast workflow.</p>
             </div>
           </article>
 
@@ -275,7 +273,7 @@
                 <h3>LFOQ 2</h3>
                 <span class="rack-card__tag">MODULATION</span>
               </div>
-              <p data-lang="rack2_short">Lightweight LFO rack for fast modulation.</p>
+              <p>Lightweight LFO rack for fast modulation.</p>
             </div>
           </article>
 
@@ -288,7 +286,7 @@
                 <h3>PHONER</h3>
                 <span class="rack-card__tag">EQ / LO-FI</span>
               </div>
-              <p data-lang="rack3_short">Focused EQ tool for phone-like band sounds.</p>
+              <p>Focused EQ tool for phone-like band sounds.</p>
             </div>
           </article>
 
@@ -301,7 +299,7 @@
                 <h3>KNOCKER™</h3>
                 <span class="rack-card__tag">FX / RISER</span>
               </div>
-              <p data-lang="rack4_short">Tension-boosting micro-riser for drops.</p>
+              <p>Tension-boosting micro-riser for drops.</p>
             </div>
           </article>
 
@@ -314,7 +312,7 @@
                 <h3>DELAYED 2</h3>
                 <span class="rack-card__tag">DELAY</span>
               </div>
-              <p data-lang="rack5_desc">Revamped classic delay with two modes.</p>
+              <p>Revamped classic delay with two modes.</p>
             </div>
           </article>
 
@@ -327,7 +325,7 @@
                 <h3>CRUSHY BOY 2</h3>
                 <span class="rack-card__tag">DISTORTION</span>
               </div>
-              <p data-lang="rack6_desc">Bitcrusher with added flavor options.</p>
+              <p>Bitcrusher with added flavor options.</p>
             </div>
           </article>
 
@@ -340,7 +338,7 @@
                 <h3>ATMO</h3>
                 <span class="rack-card__tag">REVERB</span>
               </div>
-              <p data-lang="rack7_desc">Instant atmosphere generator.</p>
+              <p>Instant atmosphere generator.</p>
             </div>
           </article>
 
@@ -353,7 +351,7 @@
                 <h3>ROOMBOY 2</h3>
                 <span class="rack-card__tag">REVERB</span>
               </div>
-              <p data-lang="rack8_desc">Unique space creator for deep backgrounds.</p>
+              <p>Unique space creator for deep backgrounds.</p>
             </div>
           </article>
         </div>
@@ -361,20 +359,20 @@
     </section>
 
     <!-- FINAL CTA -->
-    <section class="cta-final" id="footer" data-aurora="0">
+    <section class="cta-final" id="footer">
       <div class="container cta-final__inner reveal">
-        <span class="section-kicker" data-lang="footer_kicker">START CREATING</span>
-        <h2 class="cta-final__title" data-lang="footer_cta">Create more. Spend less.</h2>
-        <p class="cta-final__sub" data-lang="footer_sub">Grab our free Ableton packs or step into spectral processing with SPECTA™.</p>
+        <span class="section-kicker">START CREATING</span>
+        <h2 class="cta-final__title">Create more. Spend less.</h2>
+        <p class="cta-final__sub">Grab our free Ableton packs or step into spectral processing with SPECTA™.</p>
         <div class="cta-final__actions">
           <button type="button" class="btn btn--primary btn--lg" data-open-modal>
-            <span data-lang="btn_download">Download Free Packs</span>
+            <span>Download Free Packs</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M8 3V11.5M8 11.5L4.5 8M8 11.5L11.5 8M3 13.5H13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
           <a href="/specta/" class="btn btn--minimal btn--lg">
-            <span data-lang="btn_meet_specta">Meet SPECTA™</span>
+            <span>Meet SPECTA™</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -389,10 +387,10 @@
     <div class="container footer__inner">
       <div class="footer__links">
         <a href="/specta/" class="footer__link">SPECTA™</a>
-        <a href="https://what-is-next.vip/creative/release-notes/" class="footer__link" data-lang="footer_notes">Release Notes</a>
-        <a href="https://what-is-next.vip/tools" class="footer__link" data-lang="nav_tools">Tools</a>
+        <a href="https://what-is-next.vip/creative/release-notes/" class="footer__link">Release Notes</a>
+        <a href="https://what-is-next.vip/tools" class="footer__link">Tools</a>
         <a href="https://www.youtube.com/@what-is-next-label" target="_blank" rel="noopener noreferrer" class="footer__link">YouTube</a>
-        <a href="mailto:demo@what-is-next.vip" class="footer__link" data-lang="nav_contact">Contact</a>
+        <a href="mailto:demo@what-is-next.vip" class="footer__link">Contact</a>
       </div>
       <a href="https://what-is-next.vip" class="footer__copy">© 2026 what-is-next™</a>
     </div>
@@ -403,8 +401,8 @@
     <div class="modal-card">
       <div class="modal-card__head">
         <div>
-          <span class="modal-card__kicker" data-lang="modal_kicker">FREE DOWNLOADS</span>
-          <h3 class="modal-card__title" id="modalTitle" data-lang="modal_title">Choose what you want to download</h3>
+          <span class="modal-card__kicker">FREE DOWNLOADS</span>
+          <h3 class="modal-card__title" id="modalTitle">Choose what you want to download</h3>
         </div>
         <button type="button" class="modal-card__close" id="closeModalBtn" aria-label="Close">
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -416,8 +414,8 @@
       <div class="modal-options">
         <a href="https://quei.gumroad.com/l/m4l" target="_blank" rel="noopener noreferrer" class="modal-option">
           <div class="modal-option__info">
-            <span class="modal-option__name" data-lang="modal_m4l">Max for Live Devices</span>
-            <span class="modal-option__req" data-lang="modal_m4l_req">Free - Ableton 12 Suite or Standard with M4L required</span>
+            <span class="modal-option__name">Max for Live Devices</span>
+            <span class="modal-option__req">Free - Ableton 12 Suite or Standard with M4L required</span>
           </div>
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -426,8 +424,8 @@
 
         <a href="https://quei.gumroad.com/l/rackpack" target="_blank" rel="noopener noreferrer" class="modal-option">
           <div class="modal-option__info">
-            <span class="modal-option__name" data-lang="modal_racks">Ableton Racks</span>
-            <span class="modal-option__req" data-lang="modal_racks_req">Free - Ableton Live 12 Standard or higher required</span>
+            <span class="modal-option__name">Ableton Racks</span>
+            <span class="modal-option__req">Free - Ableton Live 12 Standard or higher required</span>
           </div>
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -438,6 +436,6 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
-  <script src="app.js?v=1" defer></script>
+  <script src="app.js?v=2" defer></script>
 </body>
 </html>
